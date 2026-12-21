@@ -1,41 +1,41 @@
 app,theme,recent_share_pct,baseline_share_pct,change_pp,z,recent_reviews,baseline_reviews,is_spike
-Zepto,Delivery partner conduct,16.4,11.2,5.2,2.19,201,2023,False
-Blinkit,Late / slow delivery,19.2,17.3,1.8,1.55,1136,10275,False
-Swiggy,Refund / money issues,16.7,13.4,3.3,1.53,281,2820,False
-Zomato,Food / product quality,14.5,12.1,2.4,1.41,400,3851,False
-Zomato,High fees / pricing,13.8,11.4,2.4,1.4,400,3851,False
-Zepto,Food / product quality,18.4,15.5,2.9,1.09,201,2023,False
-Zepto,Order cancelled by app,5.5,4.0,1.5,1.0,201,2023,False
-Zomato,Order cancelled by app,5.8,4.7,1.1,0.96,400,3851,False
-Swiggy,Order cancelled by app,10.3,8.7,1.6,0.92,281,2820,False
-Swiggy,Customer support,22.4,20.1,2.3,0.9,281,2820,False
-Zepto,Offers / membership,5.5,4.2,1.3,0.85,201,2023,False
-Swiggy,Food / product quality,12.5,10.9,1.6,0.82,281,2820,False
-Zepto,Wrong / missing items,12.4,10.9,1.5,0.65,201,2023,False
-Swiggy,App bugs / login / crash,7.5,6.5,1.0,0.63,281,2820,False
-Swiggy,Delivery partner conduct,14.6,13.3,1.3,0.61,281,2820,False
-Swiggy,Wrong / missing items,7.8,6.9,0.9,0.57,281,2820,False
-Zepto,Late / slow delivery,19.9,19.2,0.7,0.25,201,2023,False
-Blinkit,High fees / pricing,12.1,12.1,0.0,0.03,1136,10275,False
-Zepto,High fees / pricing,13.9,13.9,0.0,0.02,201,2023,False
-Zomato,Refund / money issues,9.5,9.6,-0.1,-0.04,400,3851,False
-Zepto,Customer support,21.4,21.7,-0.3,-0.1,201,2023,False
-Blinkit,Delivery partner conduct,6.4,6.6,-0.1,-0.19,1136,10275,False
-Zomato,Delivery partner conduct,9.5,9.8,-0.3,-0.22,400,3851,False
-Swiggy,Offers / membership,7.8,8.3,-0.4,-0.25,281,2820,False
-Zomato,Late / slow delivery,18.0,19.1,-1.1,-0.51,400,3851,False
-Swiggy,Late / slow delivery,25.6,27.3,-1.7,-0.62,281,2820,False
-Zepto,Refund / money issues,14.4,16.4,-2.0,-0.73,201,2023,False
-Zomato,Offers / membership,5.5,6.5,-1.0,-0.75,400,3851,False
-Blinkit,Food / product quality,9.4,10.2,-0.8,-0.82,1136,10275,False
-Swiggy,High fees / pricing,11.0,12.8,-1.8,-0.85,281,2820,False
-Blinkit,Customer support,9.0,10.0,-1.1,-1.13,1136,10275,False
-Blinkit,Offers / membership,2.2,2.8,-0.6,-1.13,1136,10275,False
-Blinkit,App bugs / login / crash,9.7,10.8,-1.1,-1.16,1136,10275,False
-Blinkit,Wrong / missing items,3.1,3.9,-0.8,-1.33,1136,10275,False
-Zomato,App bugs / login / crash,4.2,6.3,-2.1,-1.65,400,3851,False
-Blinkit,Order cancelled by app,1.1,1.8,-0.7,-1.69,1136,10275,False
-Zomato,Customer support,14.5,18.0,-3.5,-1.74,400,3851,False
-Zomato,Wrong / missing items,3.8,5.9,-2.1,-1.76,400,3851,False
-Blinkit,Refund / money issues,5.3,7.1,-1.8,-2.24,1136,10275,False
-Zepto,App bugs / login / crash,6.5,12.6,-6.1,-2.55,201,2023,False
+Zepto,Food / product quality,22.2,15.2,7.0,2.67,216,2041,True
+Swiggy,Delivery partner conduct,16.8,13.3,3.4,1.73,340,2802,False
+Swiggy,Customer support,23.5,20.1,3.5,1.5,340,2802,False
+Zepto,Delivery partner conduct,14.8,11.7,3.2,1.36,216,2041,False
+Swiggy,App bugs / login / crash,8.2,6.4,1.8,1.27,340,2802,False
+Swiggy,Refund / money issues,16.2,13.7,2.5,1.26,340,2802,False
+Zomato,High fees / pricing,13.6,11.6,2.0,1.23,419,3848,False
+Swiggy,Order cancelled by app,10.3,8.7,1.6,0.97,340,2802,False
+Blinkit,Late / slow delivery,18.3,17.4,1.0,0.86,1238,10347,False
+Zepto,High fees / pricing,15.7,13.9,1.9,0.75,216,2041,False
+Blinkit,Food / product quality,10.8,10.1,0.7,0.75,1238,10347,False
+Swiggy,Food / product quality,12.1,10.8,1.3,0.72,340,2802,False
+Blinkit,Offers / membership,3.1,2.7,0.3,0.68,1238,10347,False
+Zomato,Refund / money issues,10.5,9.7,0.8,0.55,419,3848,False
+Zomato,Order cancelled by app,5.3,4.7,0.6,0.55,419,3848,False
+Swiggy,Late / slow delivery,28.8,27.4,1.4,0.54,340,2802,False
+Zomato,Food / product quality,12.9,12.3,0.6,0.37,419,3848,False
+Zepto,Offers / membership,4.6,4.2,0.4,0.29,216,2041,False
+Zomato,Delivery partner conduct,10.3,9.9,0.4,0.23,419,3848,False
+Blinkit,Wrong / missing items,4.0,3.8,0.1,0.19,1238,10347,False
+Zepto,Order cancelled by app,4.2,4.1,0.1,0.07,216,2041,False
+Zomato,Customer support,17.4,17.7,-0.3,-0.17,419,3848,False
+Zomato,Late / slow delivery,18.9,19.3,-0.4,-0.2,419,3848,False
+Swiggy,High fees / pricing,12.4,12.8,-0.4,-0.22,340,2802,False
+Blinkit,Refund / money issues,6.8,7.0,-0.2,-0.26,1238,10347,False
+Blinkit,Delivery partner conduct,6.2,6.5,-0.2,-0.32,1238,10347,False
+Blinkit,High fees / pricing,11.9,12.2,-0.3,-0.33,1238,10347,False
+Zepto,Refund / money issues,15.3,16.2,-0.9,-0.36,216,2041,False
+Zepto,Wrong / missing items,10.2,11.0,-0.8,-0.38,216,2041,False
+Zepto,Customer support,20.4,21.6,-1.2,-0.42,216,2041,False
+Zepto,Late / slow delivery,17.6,19.1,-1.5,-0.54,216,2041,False
+Swiggy,Offers / membership,7.4,8.4,-1.1,-0.67,340,2802,False
+Blinkit,Customer support,9.5,10.1,-0.6,-0.71,1238,10347,False
+Zomato,Offers / membership,5.5,6.4,-1.0,-0.76,419,3848,False
+Zomato,App bugs / login / crash,5.0,6.1,-1.1,-0.92,419,3848,False
+Swiggy,Wrong / missing items,5.6,7.1,-1.5,-1.04,340,2802,False
+Blinkit,Order cancelled by app,1.2,1.8,-0.6,-1.45,1238,10347,False
+Blinkit,App bugs / login / crash,9.3,10.8,-1.5,-1.6,1238,10347,False
+Zomato,Wrong / missing items,3.8,5.9,-2.1,-1.73,419,3848,False
+Zepto,App bugs / login / crash,4.6,12.4,-7.8,-3.38,216,2041,False
